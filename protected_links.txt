@@ -1,0 +1,2 @@
+# Secure Assessment Companion Registry
+# Format: MODE|ATTEMPT_LIMIT|URL
